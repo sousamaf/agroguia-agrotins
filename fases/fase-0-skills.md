@@ -1,32 +1,32 @@
 # Fase 0: Base com Skills
 
-## Proposito de desenvolvimento
+## Propósito de desenvolvimento
 
-Estabelecer a base de trabalho assumindo que o estudante ja conhece o uso de Skills. Nesta fase, as Skills entram como apoio para leitura, organizacao, documentacao e revisao, mas ainda nao sao o foco principal da construcao tecnica.
+Estabelecer a base de trabalho assumindo que o estudante já conhece o uso de Skills. Nesta fase, as Skills entram como apoio para leitura, organização, documentação e revisão, mas ainda não são o foco principal da construção técnica.
 
 ## Objetivo da videoaula
 
-Apresentar o problema, o repositorio e a trilha incremental que sera construida nas fases seguintes.
+Apresentar o problema, o repositorio e a trilha incremental que será construida nas fases seguintes.
 
-## O que sera demonstrado
+## O que será demonstrado
 
-- Uso de Skills para apoiar tarefas especificas do projeto.
-- Organizacao inicial do repositorio.
-- Definicao do problema, dos artefatos-base e dos limites da solucao.
-- Registro das incertezas do mapa, sem transformar suposicoes em dados definitivos.
+- Uso de Skills para apoiar tarefas específicas do projeto.
+- Organização inicial do repositorio.
+- Definição do problema, dos artefatos-base e dos limites da solução.
+- Registro das incertezas do mapa, sem transformar suposições em dados definitivos.
 
-## Roteiro sugerido para gravacao
+## Roteiro sugerido para gravação
 
 1. Apresentar o problema central: transformar um mapa em PDF em base operacional.
-2. Mostrar o `README.md` como visao geral da trilha.
-3. Explicar que Skills ja fazem parte do repertorio inicial da turma.
-4. Apontar quais artefatos serao criados ao longo das fases.
-5. Reforcar os limites do projeto: demonstracao didatica, sem promessa de sistema cartografico completo.
+2. Mostrar o `README.md` como visão geral da trilha.
+3. Explicar que Skills já fazem parte do repertório inicial da turma.
+4. Apontar quais artefatos serão criados ao longo das fases.
+5. Reforçar os limites do projeto: demonstração didática, sem promessa de sistema cartográfico completo.
 
 ## Entrega clara
 
-- `README.md` com a visao geral da trilha.
-- Definicao dos artefatos que serao construidos nas fases seguintes.
+- `README.md` com a visão geral da trilha.
+- Definição dos artefatos que serão construídos nas fases seguintes.
 - Registro do problema central e do escopo esperado.
 
 ## Fora do escopo
@@ -37,9 +37,9 @@ Apresentar o problema, o repositorio e a trilha incremental que sera construida 
 - Criar MCP.
 - Criar agente autonomo.
 
-## Criterios de conclusao
+## Critérios de conclusão
 
-- A turma entende o problema que sera resolvido.
-- A turma entende a progressao das fases.
-- O repositorio tem uma visao geral clara e navegavel.
+- A turma entende o problema que será resolvido.
+- A turma entende a progressão das fases.
+- O repositório tem uma visão geral clara e navegável.
 
