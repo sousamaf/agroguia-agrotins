@@ -1,0 +1,32 @@
+# Arquivos temporarios do sistema/editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Ambientes e configuracoes locais
+.env
+.env.*
+!.env.example
+
+# Saidas temporarias de execucao
+tmp/
+temp/
+logs/
+*.log
+
+# Temporario: ignorar configuracoes locais de agentes.
+# Quando surgirem skills e workflows proprios do projeto,
+# revisar esta regra para versionar o conteudo relevante.
+.agents/
+
