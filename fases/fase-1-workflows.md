@@ -55,3 +55,36 @@ A verificação deve medir clareza do workflow e qualidade da organização, nã
 - As incertezas foram registradas.
 - A entrega prepara naturalmente a criação do contrato na Fase 2.
 
+## Fluxo do workflow
+
+```mermaid
+flowchart LR
+    A["Início da Fase 1"] --> B["Obter o mapa oficial da Agrotins 2026"]
+    B --> C["Salvar ou referenciar o PDF no projeto"]
+    C --> D["Ler o mapa com apoio humano e/ou IA"]
+
+    D --> E["Identificar pontos de interesse"]
+    E --> F{"Há pelo menos 8 pontos relevantes?"}
+
+    F -- "Não" --> E
+    F -- "Sim" --> G["Classificar cada ponto por tipo"]
+
+    G --> H["Registrar localização aproximada"]
+    H --> I["Registrar referência visual ou observação"]
+
+    I --> J{"A informação é segura?"}
+    J -- "Sim" --> K["Marcar como informação confiável"]
+    J -- "Não" --> L["Registrar incerteza explicitamente"]
+
+    K --> M["Organizar os dados em tabela"]
+    L --> M
+
+    M --> N["Escrever descrição geral do mapa"]
+    N --> O["Gerar mapa_agrotins_2026.md"]
+
+    O --> P{"Markdown está claro e completo?"}
+    P -- "Não" --> Q["Revisar descrição, tabela e incertezas"]
+    Q --> O
+
+    P -- "Sim" --> R["Entrega da Fase 1 concluída"]
+```
