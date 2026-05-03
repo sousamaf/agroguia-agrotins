@@ -1,0 +1,148 @@
+{
+  "pontos_de_interesse": [
+    {
+      "id": "poi-001",
+      "nome": "Entrada Principal",
+      "tipo": "entrada",
+      "localizacao_aproximada": "Lado Norte, entre blocos 88 e 125",
+      "referencia_visual": "Blocos 88 e 125",
+      "confianca": "alta",
+      "observacoes": "Acesso principal de pedestres"
+    },
+    {
+      "id": "poi-002",
+      "nome": "Pavilhão de Alimentação (266B)",
+      "tipo": "alimentacao",
+      "localizacao_aproximada": "Lado Leste, Bloco 266B",
+      "referencia_visual": "Bloco 266B",
+      "confianca": "alta",
+      "observacoes": "Área central de gastronomia"
+    },
+    {
+      "id": "poi-003",
+      "nome": "Auditório (258)",
+      "tipo": "servico",
+      "localizacao_aproximada": "Lado Leste, Bloco 258",
+      "referencia_visual": "Bloco 258",
+      "confianca": "alta",
+      "observacoes": "Espaço para eventos e palestras"
+    },
+    {
+      "id": "poi-004",
+      "nome": "Sebrae (257)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Leste, Bloco 257",
+      "referencia_visual": "Bloco 257",
+      "confianca": "alta",
+      "observacoes": "Apoio e consultoria rural"
+    },
+    {
+      "id": "poi-005",
+      "nome": "Posto de Saúde (110)",
+      "tipo": "servico",
+      "localizacao_aproximada": "Centro-Oeste, Bloco 110",
+      "referencia_visual": "Bloco 110",
+      "confianca": "alta",
+      "observacoes": "Atendimento médico de emergência"
+    },
+    {
+      "id": "poi-006",
+      "nome": "Banheiro (92)",
+      "tipo": "servico",
+      "localizacao_aproximada": "Centro, Bloco 92",
+      "referencia_visual": "Bloco 92, Rota do Cerrado",
+      "confianca": "alta",
+      "observacoes": "Localizado na Rota do Cerrado"
+    },
+    {
+      "id": "poi-007",
+      "nome": "Embrapa (279-281)",
+      "tipo": "area_demonstracao",
+      "localizacao_aproximada": "Lado Nordeste, Vitrines Tecnológicas",
+      "referencia_visual": "Vitrines Tecnológicas, 279-281",
+      "confianca": "alta",
+      "observacoes": "Pesquisa e inovação tecnológica"
+    },
+    {
+      "id": "poi-008",
+      "nome": "Scania (204)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Nordeste, Bloco 204",
+      "referencia_visual": "Bloco 204",
+      "confianca": "alta",
+      "observacoes": "Exposição de máquinas e veículos"
+    },
+    {
+      "id": "poi-009",
+      "nome": "Pavilhão de Artesanato (266A)",
+      "tipo": "cultura",
+      "localizacao_aproximada": "Lado Leste, Bloco 266A",
+      "referencia_visual": "Bloco 266A",
+      "confianca": "alta",
+      "observacoes": "Exposição de produtos artesanais"
+    },
+    {
+      "id": "poi-010",
+      "nome": "Pier - Acesso Aquático",
+      "tipo": "acesso",
+      "localizacao_aproximada": "Extremo Sul, no Lago",
+      "referencia_visual": "Legenda ao sul",
+      "confianca": "media",
+      "observacoes": "Ponto de embarque/desembarque. Operacionalidade incerta."
+    },
+    {
+      "id": "poi-011",
+      "nome": "Fazendinha Pref. de Palmas",
+      "tipo": "area_demonstracao",
+      "localizacao_aproximada": "Lado Nordeste, Bloco 275",
+      "referencia_visual": "Bloco 275",
+      "confianca": "alta",
+      "observacoes": "Espaço educativo e agricultura familiar"
+    },
+    {
+      "id": "poi-012",
+      "nome": "BASF (58)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Noroeste, Bloco 58",
+      "referencia_visual": "Bloco 58",
+      "confianca": "alta",
+      "observacoes": "Produtos para agricultura"
+    },
+    {
+      "id": "poi-013",
+      "nome": "IFTO (196)",
+      "tipo": "cultura",
+      "localizacao_aproximada": "Lado Nordeste, Bloco 196",
+      "referencia_visual": "Bloco 196",
+      "confianca": "alta",
+      "observacoes": "Educação e tecnologia rural"
+    },
+    {
+      "id": "poi-014",
+      "nome": "Yamaha (198)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Nordeste, Bloco 198",
+      "referencia_visual": "Bloco 198",
+      "confianca": "alta",
+      "observacoes": "Exposição de veículos"
+    },
+    {
+      "id": "poi-015",
+      "nome": "Unitec (127)",
+      "tipo": "servico",
+      "localizacao_aproximada": "Centro-Norte, Bloco 127",
+      "referencia_visual": "Bloco 127",
+      "confianca": "alta",
+      "observacoes": "Consultoria e apoio técnico"
+    },
+    {
+      "id": "poi-016",
+      "nome": "Aprosoja (128)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Norte, Bloco 128",
+      "referencia_visual": "Bloco 128",
+      "confianca": "alta",
+      "observacoes": "Representação de produtores"
+    }
+  ]
+}

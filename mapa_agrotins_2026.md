@@ -17,6 +17,12 @@ O evento Agrotins 2026 apresenta uma estrutura organizada em blocos numerados e 
 | Pavilhão de Artesanato (266A) | Expositor / Cultura | Lado Leste, Bloco 266A | Exposição de produtos artesanais | Informação confiável |
 | Pier - Acesso Aquático | Serviço / Acesso | Extremo Sul, no Lago | Ponto de embarque/desembarque | Ver Registro de Incertezas |
 | Fazendinha Pref. de Palmas | Área de Demonstração | Lado Nordeste, Bloco 275 | Espaço educativo e agricultura familiar | Informação confiável |
+| BASF (58) | Expositor | Lado Noroeste, Bloco 58 | Produtos para agricultura | Informação confiável |
+| IFTO (196) | Serviço / Cultura | Lado Nordeste, Bloco 196 | Educação e tecnologia rural | Informação confiável |
+| Yamaha (198) | Expositor | Lado Nordeste, Bloco 198 | Exposição de veículos | Informação confiável |
+| Unitec (127) | Serviço / Apoio | Centro-Norte, Bloco 127 | Consultoria e apoio técnico | Informação confiável |
+| Aprosoja (128) | Expositor | Centro-Norte, Bloco 128 | Representação de produtores | Informação confiável |
+
 
 ## Registro de Incertezas
 - **Escala Visual:** Conforme nota no próprio mapa, todas as medidas devem ser conferidas no local; a precisão absoluta da localização depende da calibração em campo.

@@ -1,0 +1,186 @@
+workflow:
+  id: extracao-mapa-agrotins-2026
+  nome: Extração contratual de dados do mapa Agrotins 2026
+  versao: "2.0"
+  fases:
+    - fase_1_workflows
+    - fase_2_workflows_contratos
+  objetivo: >
+    Transformar o mapa visual da Agrotins 2026 em uma descrição textual
+    organizada e depois converter essa descrição em dados JSON validáveis.
+
+entradas:
+  arquivos_obrigatorios:
+    - nome: mapa_agrotins_2026.pdf
+      tipo: pdf
+      origem: https://central.to.gov.br/download/475331
+
+  arquivos_intermediarios:
+    - nome: mapa_agrotins_2026.md
+      tipo: markdown
+      gerado_na_fase: 1
+      usado_na_fase: 2
+
+restricoes:
+  gerais:
+    - Não inventar informações ausentes no mapa.
+    - Registrar incertezas explicitamente.
+    - Não prometer precisão cartográfica.
+    - Não calcular rotas reais.
+
+etapas:
+  - id: obter_mapa
+    fase: 1
+    descricao: Verificar se o PDF oficial está disponível no projeto.
+    saida_esperada: mapa_agrotins_2026.pdf
+
+  - id: extrair_descricao_textual
+    fase: 1
+    descricao: Ler o mapa e produzir uma descrição textual organizada.
+    saida_esperada: mapa_agrotins_2026.md
+    contrato_saida:
+      formato: markdown
+      secoes_obrigatorias:
+        - Descrição do Mapa Agrotins 2026
+        - Visão Geral
+        - Tabela de Pontos de Interesse
+        - Registro de Incertezas
+      tabela_pontos_interesse:
+        minimo_linhas: 8
+        colunas_obrigatorias:
+          - Nome
+          - Tipo
+          - Localização Aproximada
+          - Observação
+          - Segurança da Informação
+
+  - id: revisar_markdown
+    fase: 2
+    descricao: Revisar a tabela criada na Fase 1 antes da conversão para JSON.
+    entrada: mapa_agrotins_2026.md
+    criterio_conclusao:
+      - A tabela possui dados suficientes para gerar registros estruturados.
+
+  - id: definir_schema
+    fase: 2
+    descricao: Criar o contrato JSON para pontos de interesse.
+    saida_esperada: schema_ponto_interesse.json
+
+  - id: converter_para_json
+    fase: 2
+    descricao: Converter a descrição textual em JSON seguindo o schema.
+    entradas:
+      - mapa_agrotins_2026.md
+      - schema_ponto_interesse.json
+    saida_esperada: mapa_agrotins_2026.json
+
+  - id: validar_json
+    fase: 2
+    descricao: Validar o JSON contra o schema.
+    entradas:
+      - mapa_agrotins_2026.json
+      - schema_ponto_interesse.json
+    criterio_conclusao:
+      - O JSON é válido ou os erros estruturais foram identificados.
+
+  - id: corrigir_erro_estrutural
+    fase: 2
+    descricao: Corrigir pelo menos um erro detectado pela validação.
+    criterio_conclusao:
+      - A correção demonstra o valor do contrato.
+
+contratos:
+  ponto_interesse:
+    campos_obrigatorios:
+      - id
+      - nome
+      - tipo
+      - localizacao_aproximada
+      - referencia_visual
+      - confianca
+
+    campos_opcionais:
+      - observacoes
+
+    regras:
+      id:
+        tipo: string
+        exemplo: poi-001
+
+      nome:
+        tipo: string
+        minimo_caracteres: 2
+
+      tipo:
+        tipo: string
+        valores_sugeridos:
+          - entrada
+          - alimentacao
+          - servico
+          - expositor
+          - area_demonstracao
+          - cultura
+          - acesso
+          - outro
+
+      localizacao_aproximada:
+        tipo: string
+        descricao: Referência espacial aproximada, sem precisão cartográfica.
+
+      referencia_visual:
+        tipo: string
+        descricao: Bloco, rota, setor, legenda ou evidência visual usada.
+
+      confianca:
+        tipo: string
+        valores_permitidos:
+          - alta
+          - media
+          - baixa
+
+      observacoes:
+        tipo: string
+        descricao: Comentários adicionais, dúvidas ou ressalvas.
+
+validacao:
+  fase_1:
+    criterios:
+      - mapa_agrotins_2026.md foi criado.
+      - Há pelo menos 8 pontos de interesse.
+      - Todos os pontos possuem tipo.
+      - Todos os pontos possuem localização aproximada.
+      - Incertezas foram registradas.
+      - O texto não promete rota ou precisão cartográfica.
+
+  fase_2:
+    criterios:
+      - schema_ponto_interesse.json foi criado.
+      - mapa_agrotins_2026.json foi criado.
+      - Todos os registros seguem os campos obrigatórios.
+      - Os tipos dos campos respeitam o schema.
+      - Valores controlados são respeitados quando definidos.
+      - Pelo menos um erro estrutural foi detectado ou corrigido.
+
+politica_de_incerteza:
+  confianca_alta:
+    - Nome claramente visível no mapa.
+    - Localização com referência visual direta.
+
+  confianca_media:
+    - Ponto visível, mas localização aproximada.
+    - Referência visual parcial.
+
+  confianca_baixa:
+    - Informação ambígua.
+    - Existência provável, mas posição ou uso pouco claros.
+
+saida_final:
+  fase_1:
+    arquivo: mapa_agrotins_2026.md
+    finalidade: Descrição textual organizada.
+
+  fase_2:
+    arquivos:
+      - schema_ponto_interesse.json
+      - mapa_agrotins_2026.json
+    finalidade: Dados estruturados e validáveis.

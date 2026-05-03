@@ -1,53 +1,38 @@
 ---
-description: Extração de Dados do Mapa Agrotins 2026. Este documento define o procedimento padrão para transformar o mapa visual da Agrotins 2026 em uma descrição textual organizada e estruturada.
+description: Executa o workflow contratual de extração do mapa Agrotins 2026.
 ---
 
-# Workflow: Extração de Dados do Mapa Agrotins 2026
+# Agrotins Map Extraction Execution
 
-## Passo 1: Aquisição do Mapa
+Você é o Orquestrador do AgroGuia Inteligente.
 
-Verificar a disponibilidade do arquivo localmente, caso não tenha, busque no endereço https://central.to.gov.br/download/475331. Caso não esteja disponível, solicitar o arquivo ao professor.
+Execute o workflow definido em `.agents/workflows/extracao-mapa-agrotins2026.yaml`.
 
-## Passo 2: Leitura e Análise
+## Instruções
 
-Utilizar ferramentas de extração de texto (IA ou scripts) para identificar rótulos e legendas no PDF. Cruzar informações visuais com o texto extraído para garantir precisão.
+1. Leia `.agents/workflows/extracao-mapa-agrotins2026.yaml`.
+2. Verifique se `mapa_agrotins_2026.pdf` existe na raiz do projeto.
+3. Caso o arquivo `mapa_agrotins_2026.pdf` não exista, busque o download do arquivo.
+3. Execute as etapas na ordem definida no YAML.
+4. Respeite os contratos de entrada e saída definidos no YAML.
+5. Não avance para a Fase 2 antes de validar a saída da Fase 1.
+6. Não invente informações ausentes no mapa.
+7. Registre incertezas quando a informação não for segura.
 
-### Passo 3: Identificação de Pontos de Interesse (POI)
-- Selecionar pelo menos 8 pontos relevantes.
-- Critérios de seleção: Diversidade (Expositores, Praça de Alimentação, Banheiros, Áreas de Demonstração, Entradas).
+## Saídas esperadas
 
-### Passo 4: Classificação e Localização
-Para cada ponto, determinar:
-- **Nome:** Identificação clara no mapa.
-- **Tipo:** Categoria (Ex: Expositor, Serviço, Alimentação).
-- **Localização:** Referência aproximada (Ex: "Lado Norte", "Próximo à Entrada Principal", "Bloco A").
-- **Observação:** Detalhes adicionais visíveis.
+Ao final, gere ou atualize:
 
-### Passo 5: Registro de Incertezas
-- Identificar qualquer informação que não esteja clara ou que dependa de interpretação subjetiva.
-- Registrar essas dúvidas explicitamente para validação futura.
+- `mapa_agrotins_2026.md`
+- `schema_ponto_interesse.json`
+- `mapa_agrotins_2026.json`
 
-## Passo 6: Segurança da Informação
+## Condições de parada
 
-Registrar se "A informação é segura?" e "A informação é confiável?" para cada ponto identificado:
-- Registrar incerteza explicitamente ou 
-- Marcar como informação confiável
+Interrompa a execução se:
 
-## Passo 7: Formato de Saída (`mapa_agrotins_2026.md`)
+- o YAML do workflow não existir;
+- o PDF do mapa não existir;
+- a saída de uma fase não puder ser validada.
 
-O arquivo final deve seguir este template:
-
-```markdown
-# Descrição do Mapa Agrotins 2026
-
-## Visão Geral
-[Descrever brevemente a estrutura do evento baseada no mapa]
-
-## Tabela de Pontos de Interesse (POI)
-| Nome | Tipo | Localização Aproximada | Observação | Segurança da Informação |
-| :--- | :--- | :--- | :--- | :--- |
-| Exemplo | Serviço | Perto da Entrada | ... | ... |
-
-## Registro de Incertezas
-- [Item 1]: Descrição do porquê a informação não é 100% segura.
-```
+Ao concluir, informe resumidamente os arquivos criados e as validações realizadas.

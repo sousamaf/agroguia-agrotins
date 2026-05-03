@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ponto de Interesse Agrotins 2026",
+  "type": "object",
+  "properties": {
+    "pontos_de_interesse": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "nome", "tipo", "localizacao_aproximada", "referencia_visual", "confianca"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^poi-\\d{3}$"
+          },
+          "nome": {
+            "type": "string",
+            "minLength": 2
+          },
+          "tipo": {
+            "type": "string",
+            "enum": ["entrada", "alimentacao", "servico", "expositor", "area_demonstracao", "cultura", "acesso", "outro"]
+          },
+          "localizacao_aproximada": {
+            "type": "string"
+          },
+          "referencia_visual": {
+            "type": "string"
+          },
+          "confianca": {
+            "type": "string",
+            "enum": ["alta", "media", "baixa"]
+          },
+          "observacoes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": ["pontos_de_interesse"]
+}
