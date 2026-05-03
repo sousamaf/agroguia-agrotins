@@ -101,12 +101,12 @@
     },
     {
       "id": "poi-012",
-      "nome": "BASF (58)",
+      "nome": "Delta Agro (57/58/61)",
       "tipo": "expositor",
-      "localizacao_aproximada": "Lado Noroeste, Bloco 58",
-      "referencia_visual": "Bloco 58",
+      "localizacao_aproximada": "Lado Norte, Leste da Rota do Cerrado",
+      "referencia_visual": "Blocos 57, 58, 61",
       "confianca": "alta",
-      "observacoes": "Produtos para agricultura"
+      "observacoes": "Exposição de máquinas e insumos (Atualizado via Mapa V2)"
     },
     {
       "id": "poi-013",
@@ -197,6 +197,348 @@
       "referencia_visual": "Bloco 308",
       "confianca": "alta",
       "observacoes": "Unidade adicional do IFTO"
+    },
+    {
+      "id": "poi-023",
+      "nome": "LONG-PING (05/06)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo ao Transbordo",
+      "referencia_visual": "Blocos 05, 06",
+      "confianca": "alta",
+      "observacoes": "Sementes e tecnologia"
+    },
+    {
+      "id": "poi-024",
+      "nome": "TOAGRO (07)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Oeste da Rota do Cerrado",
+      "referencia_visual": "Bloco 07",
+      "confianca": "alta",
+      "observacoes": "Insumos agrícolas"
+    },
+    {
+      "id": "poi-025",
+      "nome": "Força de Segurança (55)",
+      "tipo": "servico",
+      "localizacao_aproximada": "Lado Norte, próximo ao Transbordo",
+      "referencia_visual": "Bloco 55",
+      "confianca": "alta",
+      "observacoes": "Segurança e apoio"
+    },
+    {
+      "id": "poi-026",
+      "nome": "Planalto (56/59/60)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste da Rota do Cerrado",
+      "referencia_visual": "Blocos 56, 59, 60",
+      "confianca": "alta",
+      "observacoes": "Máquinas agrícolas"
+    },
+    {
+      "id": "poi-027",
+      "nome": "Grandtec (82/83/86/87)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada Principal",
+      "referencia_visual": "Blocos 82, 83, 86, 87",
+      "confianca": "alta",
+      "observacoes": "Máquinas e equipamentos"
+    },
+    {
+      "id": "poi-028",
+      "nome": "Facchini (84)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada Principal",
+      "referencia_visual": "Bloco 84",
+      "confianca": "alta",
+      "observacoes": "Implementos rodoviários"
+    },
+    {
+      "id": "poi-029",
+      "nome": "FF Motors (85)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada Principal",
+      "referencia_visual": "Bloco 85",
+      "confianca": "alta",
+      "observacoes": "Concessionária de veículos"
+    },
+    {
+      "id": "poi-030",
+      "nome": "Via Alliance Renault (88)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada Principal",
+      "referencia_visual": "Bloco 88",
+      "confianca": "alta",
+      "observacoes": "Veículos utilitários"
+    },
+    {
+      "id": "poi-031",
+      "nome": "Interdiesel (89)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada Principal",
+      "referencia_visual": "Bloco 89",
+      "confianca": "alta",
+      "observacoes": "Peças e serviços diesel"
+    },
+    {
+      "id": "poi-032",
+      "nome": "Precisa Aéreo Agrícola (90)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste da Rota do Nelore",
+      "referencia_visual": "Bloco 90",
+      "confianca": "alta",
+      "observacoes": "Aviação agrícola"
+    },
+    {
+      "id": "poi-033",
+      "nome": "Grupo Umuarama (91/94)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste da Rota do Nelore",
+      "referencia_visual": "Blocos 91, 94",
+      "confianca": "alta",
+      "observacoes": "Concessionária multimarca"
+    },
+    {
+      "id": "poi-034",
+      "nome": "Transrio (93)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste da Rota do Nelore",
+      "referencia_visual": "Bloco 93",
+      "confianca": "alta",
+      "observacoes": "Caminhões e ônibus"
+    },
+    {
+      "id": "poi-035",
+      "nome": "Du Gregorio (95)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste da Rota do Nelore",
+      "referencia_visual": "Bloco 95",
+      "confianca": "alta",
+      "observacoes": "Insumos e sementes"
+    },
+    {
+      "id": "poi-036",
+      "nome": "Fourmaq (125/126)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste da Entrada Principal",
+      "referencia_visual": "Blocos 125, 126",
+      "confianca": "alta",
+      "observacoes": "Máquinas e motores"
+    },
+    {
+      "id": "poi-037",
+      "nome": "Agriv Sementes (129B)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste da Entrada Principal",
+      "referencia_visual": "Bloco 129B",
+      "confianca": "alta",
+      "observacoes": "Produção de sementes"
+    },
+    {
+      "id": "poi-038",
+      "nome": "Itália Agro (189)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada de Veículos",
+      "referencia_visual": "Bloco 189",
+      "confianca": "alta",
+      "observacoes": "Tecnologia agrícola"
+    },
+    {
+      "id": "poi-039",
+      "nome": "Mappler (190)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada de Veículos",
+      "referencia_visual": "Bloco 190",
+      "confianca": "alta",
+      "observacoes": "Soluções em pulverização"
+    },
+    {
+      "id": "poi-040",
+      "nome": "Agrox (191)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada de Veículos",
+      "referencia_visual": "Bloco 191",
+      "confianca": "alta",
+      "observacoes": "Consultoria e insumos"
+    },
+    {
+      "id": "poi-041",
+      "nome": "Fazendão (192)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo à Entrada de Veículos",
+      "referencia_visual": "Bloco 192",
+      "confianca": "alta",
+      "observacoes": "Grãos e logística"
+    },
+    {
+      "id": "poi-042",
+      "nome": "Real Lubrificantes (193B)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo ao Portão de Acesso",
+      "referencia_visual": "Bloco 193B",
+      "confianca": "alta",
+      "observacoes": "Óleos e graxas"
+    },
+    {
+      "id": "poi-043",
+      "nome": "Pagé (193)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, próximo ao Portão de Acesso",
+      "referencia_visual": "Bloco 193",
+      "confianca": "alta",
+      "observacoes": "Silos e armazenagem"
+    },
+    {
+      "id": "poi-044",
+      "nome": "Comil (304)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste do Portão de Acesso",
+      "referencia_visual": "Bloco 304",
+      "confianca": "alta",
+      "observacoes": "Silos e secadores"
+    },
+    {
+      "id": "poi-045",
+      "nome": "Sindicato Rural de Palmas (307)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Lado Norte, Leste do Portão de Acesso",
+      "referencia_visual": "Bloco 307",
+      "confianca": "alta",
+      "observacoes": "Apoio ao produtor local"
+    },
+    {
+      "id": "poi-046",
+      "nome": "Plantações Demonstrativas (271-278)",
+      "tipo": "area_demonstracao",
+      "localizacao_aproximada": "Lado Leste, Vitrines Tecnológicas",
+      "referencia_visual": "Blocos 271-278",
+      "confianca": "alta",
+      "observacoes": "Culturas variadas em campo"
+    },
+    {
+      "id": "poi-047",
+      "nome": "Corteva (15)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Oeste, Rota do Cerrado",
+      "referencia_visual": "Bloco 15",
+      "confianca": "alta",
+      "observacoes": "Defensivos e biotecnologia"
+    },
+    {
+      "id": "poi-048",
+      "nome": "Arbaza Sementes (16)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Oeste, Rota do Cerrado",
+      "referencia_visual": "Bloco 16",
+      "confianca": "alta",
+      "observacoes": "Produção de sementes"
+    },
+    {
+      "id": "poi-049",
+      "nome": "Nativa (09)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Oeste, Rota do Cerrado",
+      "referencia_visual": "Bloco 09",
+      "confianca": "alta",
+      "observacoes": "Insumos e serviços"
+    },
+    {
+      "id": "poi-050",
+      "nome": "Jaraguá Máquinas (63/64/66/67)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro, próximo à Rota do Cerrado",
+      "referencia_visual": "Blocos 63, 64, 66, 67",
+      "confianca": "alta",
+      "observacoes": "Revenda Case IH"
+    },
+    {
+      "id": "poi-051",
+      "nome": "Amazone MP Agro (65/68)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro, próximo à Rota do Cerrado",
+      "referencia_visual": "Blocos 65, 68",
+      "confianca": "alta",
+      "observacoes": "Implementos de precisão"
+    },
+    {
+      "id": "poi-052",
+      "nome": "Planeta Chevrolet (75/96/97)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro, Rota das Abelhas",
+      "referencia_visual": "Blocos 75, 96, 97",
+      "confianca": "alta",
+      "observacoes": "Veículos leves e utilitários"
+    },
+    {
+      "id": "poi-053",
+      "nome": "Drone Pro (97)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro, Rota das Abelhas",
+      "referencia_visual": "Bloco 97",
+      "confianca": "alta",
+      "observacoes": "Drones para agricultura"
+    },
+    {
+      "id": "poi-054",
+      "nome": "Panter (70)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro, Rota das Abelhas",
+      "referencia_visual": "Bloco 70",
+      "confianca": "alta",
+      "observacoes": "Implementos agrícolas"
+    },
+    {
+      "id": "poi-055",
+      "nome": "Uniggel (133/134)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Leste, Rota do Peixe",
+      "referencia_visual": "Blocos 133, 134",
+      "confianca": "alta",
+      "observacoes": "Sementes e proteção"
+    },
+    {
+      "id": "poi-056",
+      "nome": "Marca Motors (135/138)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Leste, Rota do Peixe",
+      "referencia_visual": "Blocos 135, 138",
+      "confianca": "alta",
+      "observacoes": "Mitsubishi e Suzuki"
+    },
+    {
+      "id": "poi-057",
+      "nome": "Eurochem (136)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Leste, Rota do Peixe",
+      "referencia_visual": "Bloco 136",
+      "confianca": "alta",
+      "observacoes": "Fertilizantes e nutrição"
+    },
+    {
+      "id": "poi-058",
+      "nome": "Calcário Milenium (137)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Leste, Rota do Peixe",
+      "referencia_visual": "Bloco 137",
+      "confianca": "alta",
+      "observacoes": "Corretivos de solo"
+    },
+    {
+      "id": "poi-059",
+      "nome": "Basa (132)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Leste, Rota do Peixe",
+      "referencia_visual": "Bloco 132",
+      "confianca": "alta",
+      "observacoes": "Banco da Amazônia"
+    },
+    {
+      "id": "poi-060",
+      "nome": "Covezi Iveco (131)",
+      "tipo": "expositor",
+      "localizacao_aproximada": "Centro-Leste, Rota do Peixe",
+      "referencia_visual": "Bloco 131",
+      "confianca": "alta",
+      "observacoes": "Concessionária Iveco"
     }
   ]
 }

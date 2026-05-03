@@ -89,6 +89,29 @@ etapas:
     criterio_conclusao:
       - A correção demonstra o valor do contrato.
 
+  - id: definir_missao_agente_roteirista
+    fase: 4
+    descricao: Definir a missão do agente roteirista.
+    entrada:
+      - interesses_do_visitante
+    saida_esperada:
+      - missão clara e limitada
+
+  - id: consultar_ferramentas_pelo_agente_roteirista
+    fase: 4
+    descricao: Consultar ferramentas MCP autorizadas conforme os interesses.
+    ferramentas_permitidas:
+      - buscar_ponto_por_nome
+      - listar_pontos_por_tipo
+      - obter_ponto_por_id
+    limite_consultas: 6
+
+  - id: gerar_roteiro_visitante
+    fase: 4
+    descricao: Gerar roteiro textual aproximado para o visitante.
+    saida_esperada: roteiro_visitante.md
+
+
 contratos:
   ponto_interesse:
     campos_obrigatorios:
@@ -142,6 +165,21 @@ contratos:
       observacoes:
         tipo: string
         descricao: Comentários adicionais, dúvidas ou ressalvas.
+  
+  roteiro_visitante:
+    arquivo: roteiro_visitante.md
+    formato: markdown
+    secoes_obrigatorias:
+      - Perfil do visitante
+      - Interesses declarados
+      - Consultas realizadas
+      - Pontos sugeridos
+      - Roteiro sugerido
+      - Incertezas e limites
+    regras:
+      - Não prometer precisão cartográfica.
+      - Justificar cada ponto sugerido.
+      - Registrar ausência de informação quando a ferramenta não encontrar dados.
 
 validacao:
   fase_1:
