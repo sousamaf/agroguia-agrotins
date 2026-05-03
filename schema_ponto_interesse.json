@@ -19,7 +19,7 @@
           },
           "tipo": {
             "type": "string",
-            "enum": ["entrada", "alimentacao", "servico", "expositor", "area_demonstracao", "cultura", "acesso", "outro"]
+            "enum": ["entrada", "alimentacao", "servico", "expositor", "area_demonstracao", "cultura", "educacao", "acesso", "outro"]
           },
           "localizacao_aproximada": {
             "type": "string"

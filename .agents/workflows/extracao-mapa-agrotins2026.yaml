@@ -13,7 +13,7 @@ entradas:
   arquivos_obrigatorios:
     - nome: mapa_agrotins_2026.pdf
       tipo: pdf
-      origem: https://central.to.gov.br/download/475331
+      origem: python tools_mapa_apoio.py -> baixar_mapa()
 
   arquivos_intermediarios:
     - nome: mapa_agrotins_2026.md
@@ -31,7 +31,7 @@ restricoes:
 etapas:
   - id: obter_mapa
     fase: 1
-    descricao: Verificar se o PDF oficial está disponível no projeto.
+    descricao: Obter o PDF oficial através do método baixar_mapa() em tools_mapa_apoio.py.
     saida_esperada: mapa_agrotins_2026.pdf
 
   - id: extrair_descricao_textual
@@ -76,7 +76,7 @@ etapas:
 
   - id: validar_json
     fase: 2
-    descricao: Validar o JSON contra o schema.
+    descricao: Validar o JSON contra o schema usando o método validar_json() em tools_mapa_apoio.py.
     entradas:
       - mapa_agrotins_2026.json
       - schema_ponto_interesse.json
@@ -120,6 +120,7 @@ contratos:
           - expositor
           - area_demonstracao
           - cultura
+          - educacao
           - acesso
           - outro
 

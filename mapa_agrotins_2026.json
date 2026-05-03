@@ -111,7 +111,7 @@
     {
       "id": "poi-013",
       "nome": "IFTO (196)",
-      "tipo": "cultura",
+      "tipo": "educacao",
       "localizacao_aproximada": "Lado Nordeste, Bloco 196",
       "referencia_visual": "Bloco 196",
       "confianca": "alta",
@@ -143,6 +143,60 @@
       "referencia_visual": "Bloco 128",
       "confianca": "alta",
       "observacoes": "Representação de produtores"
+    },
+    {
+      "id": "poi-017",
+      "nome": "UNITINS (287)",
+      "tipo": "educacao",
+      "localizacao_aproximada": "Lado Sudeste, Bloco 287",
+      "referencia_visual": "Bloco 287",
+      "confianca": "alta",
+      "observacoes": "Universidade Estadual do Tocantins"
+    },
+    {
+      "id": "poi-018",
+      "nome": "UFT (283)",
+      "tipo": "educacao",
+      "localizacao_aproximada": "Lado Leste, Bloco 283",
+      "referencia_visual": "Bloco 283",
+      "confianca": "alta",
+      "observacoes": "Universidade Federal do Tocantins"
+    },
+    {
+      "id": "poi-019",
+      "nome": "FAPT (284)",
+      "tipo": "servico",
+      "localizacao_aproximada": "Lado Leste, Bloco 284",
+      "referencia_visual": "Bloco 284",
+      "confianca": "alta",
+      "observacoes": "Fundação de Amparo à Pesquisa do Tocantins"
+    },
+    {
+      "id": "poi-020",
+      "nome": "ULBRA (197)",
+      "tipo": "educacao",
+      "localizacao_aproximada": "Lado Nordeste, Bloco 197",
+      "referencia_visual": "Bloco 197",
+      "confianca": "alta",
+      "observacoes": "Instituição de ensino privado"
+    },
+    {
+      "id": "poi-021",
+      "nome": "SENAR (258)",
+      "tipo": "servico",
+      "localizacao_aproximada": "Lado Leste, Bloco 258",
+      "referencia_visual": "Bloco 258",
+      "confianca": "alta",
+      "observacoes": "Formação profissional rural"
+    },
+    {
+      "id": "poi-022",
+      "nome": "IFTO (308)",
+      "tipo": "educacao",
+      "localizacao_aproximada": "Lado Nordeste, Bloco 308",
+      "referencia_visual": "Bloco 308",
+      "confianca": "alta",
+      "observacoes": "Unidade adicional do IFTO"
     }
   ]
 }
